@@ -1,0 +1,186 @@
+.Room-container{
+      min-height: 100vh;
+      font-family: "Lato",sans-serif;
+}
+  
+.navbar{ height:70px;
+      width: 100%;
+    /*background-color: #f1c6c6;*/
+      display:flex; 
+      align-items: center;
+      justify-content: space-between;
+     
+    }
+.navbar button{ padding:6px 10px;
+        height:28px;
+        width:80px;
+        place-items: center;
+        color: #000000;
+        border-radius: 15px;
+        font-family: inherit;
+        border: none;
+        position: relative;
+        cursor: pointer;
+        overflow: hidden;
+        z-index: 1;
+        box-shadow:4px 4px 8px  #3e24b1b4 ,-4px -4px 8px#62ce58b4;
+       }
+.navbar-icons{display:flex; font-size:12px; gap:8px;}       
+.navbar-icons button{border-radius: 12px;border: none;}       
+.navbar button:hover{
+  background-color: lab(93.3% -10.21 10.65);
+}
+.menu{
+          list-style: none;
+          display:flex;
+          gap: 25px;
+          margin-right:8%
+           }
+.logo{
+      margin-left: 6%;
+      max-width: 180px;
+       height: auto;}
+       
+ .Div-2{
+          display: flex;align-items: center;
+          width: 85%;
+          justify-content:space-between;
+          border-radius: 15px;
+          border-bottom: 25px;
+          padding:5px 40px;
+          gap:40px;
+          max-width: 1100px;
+          margin: 40px auto; flex-wrap: wrap;}
+.content{
+        flex: 1 1 400px;}
+.content h1{
+  text-align: center;
+}
+.content p{
+   text-align: center;
+    font-size:18px;
+    line-height: 1.6; }
+.room-actions{display: flex;flex-direction: column;align-items: center;gap:14px;margin-top: 20px;}
+.primary-btn{    
+        min-width:180px;    
+        height:52px;    
+        padding:0 25px;   
+        border:none;    
+        border-radius:30px;    
+        background:white; 
+        font-size:clamp(15px, 1.1vw, 18px);    
+        font-weight:500;  
+       cursor:pointer;   
+       transition:0.3s;    
+       box-shadow:0 0 12px #8a7cf7;}
+.primary-btn:hover{ transform:scale(1.03);}
+
+
+
+/* ===== ROOM FORM ===== */
+.room-form{
+  /*background-color: #000000;*/
+    width:100%;
+    max-width:520px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:22px;
+   margin-top:25px;
+}
+/* ===== INPUT BOXES ===== */
+.room-form input,.join-box input{
+    width:90%;
+    max-width:520px;
+    height:40px;
+    padding:0 22px;
+    border:none;
+    outline:none;
+    border-radius:18px;
+    font-size:17px;
+    background:white;
+    box-shadow:0 4px 12px rgba(189, 185, 185, 0.795);
+    transition:0.3s;
+}
+/* ===== INPUT FOCUS ===== */
+.room-form input:focus,.join-box input:focus{
+    box-shadow:
+    0 4px 15px rgba(0,0,0,0.18);
+}
+/* ===== PASSWORD BOX ===== */
+.password-box{
+    width:90%;
+    max-width:520px;
+   position:relative;
+}
+.password-box input{
+    width:90%;
+    padding-right:55px;
+}
+/* ===== EYE ICON ===== */
+.eye-icon{
+    position:absolute;
+    right:25px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#666;
+    cursor:pointer;
+    font-size:20px;
+}
+/* ===== BUTTONS ===== */
+.primary-btn{
+    width:220px;
+    height:54px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    font-size:18px;
+    font-weight:500;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:
+    0 4px 12px rgba(0,0,0,0.18);
+}
+/* ===== BUTTON HOVER ===== */
+.primary-btn:hover{
+    transform:scale(1.03);
+}
+/* ===== JOIN SECTION ===== */
+.join-box{
+    width:100%;
+    max-width:520px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:18px;
+    margin-top:10px;
+}
+/* ===== OR TEXT ===== */
+.or-text{
+    font-size:32px;
+    font-weight:600;
+    margin:20px 0 15px;
+}
+
+
+.img { 
+     flex: 1 1 350px;position: relative;
+    align-items: right; height: auto;} 
+  .img img {
+    max-width: 100%;
+    height:auto
+  }
+@media(max-width:992px){    
+.Div-2{ flex-direction:column;gap:40px;padding:40px 20px;}   
+.img img{ width:100%;max-width:500px;}   
+.join-box{flex-direction:column;}
+
+@media(max-width:600px){   
+.content h1{font-size:34px;}
+.content p{font-size:16px;} 
+.room-form input,.join-box input{height:52px;}   
+.primary-btn{height:50px;}   
+.navbar{flex-direction:column; gap:20px;}    
+.menu{width:100%;justify-content:center;}}
+.content{width:100%; margin-bottom: 20px; }
+}
